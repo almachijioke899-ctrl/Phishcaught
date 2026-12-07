@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="PhishCaught is an educational tool for identifying suspicious URLs and messages.">
+
+    <title>PhishCaught | Security Analysis</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="topbar">
+        <a href="index.html" class="brand">
+            <span class="brand-icon">◈</span>
+            Phish<span>Caught</span>
+        </a>
+
+        <div class="topbar-status">
+            <span class="status-dot"></span>
+            Local Analysis
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard">
+
+        <!-- INTRODUCTION -->
+        <section class="welcome-section">
+            <p class="eyebrow">SECURITY INTELLIGENCE / OVERVIEW</p>
+
+            <h1>
+                See Beyond the
+                <span>Suspicious.</span>
+            </h1>
+
+            <p class="welcome-description">
+                Examine suspicious URLs and messages, understand
+                potential warning signs, and make more informed
+                digital security decisions.
+            </p>
+        </section>
+
+        <!-- ANALYSIS OPTIONS -->
+        <section class="analysis-grid">
+
+            <!-- URL ANALYSIS -->
+            <article class="analysis-card">
+
+                <div class="card-heading">
+                    <div class="card-icon">↗</div>
+                    <span class="card-label">01 / URL ANALYSIS</span>
+                </div>
+
+                <h2>Inspect a URL</h2>
+
+                <p>
+                    Examine a web address for suspicious patterns
+                    and potentially misleading structures.
+                </p>
+
+                <form id="url-form">
+
+                    <label for="url-input">Website address</label>
+
+                    <input
+                        type="text"
+                        id="url-input"
+                        placeholder="https://example.com"
+                        autocomplete="off"
+                    >
+
+                    <button type="submit">
+                        Analyze URL
+                        <span>→</span>
+                    </button>
+
+                </form>
+
+                <div id="url-results" class="results-panel" aria-live="polite">
+                    <p>Your analysis results will appear here.</p>
+                </div>
+
+            </article>
+
+            <!-- MESSAGE ANALYSIS -->
+            <article class="analysis-card">
+
+                <div class="card-heading">
+                    <div class="card-icon">⌕</div>
+                    <span class="card-label">02 / MESSAGE ANALYSIS</span>
+                </div>
+
+                <h2>Inspect a Message</h2>
+
+                <p>
+                    Examine message content for common phishing
+                    indicators, unusual requests and suspicious language.
+                </p>
+
+                <form id="message-form">
+
+                    <label for="message-input">Message content</label>
+
+                    
+            <textarea
+    id="message-input"
+    placeholder="Paste a suspicious message here..."
+    rows="5"
+    maxlength="5000"
+    aria-describedby="message-counter"
+           ></textarea>
+
+<p id="message-counter" class="character-counter">
+    0 / 5000 characters
+</p>
+
+<button type="submit">
+    Analyze Message
+    <span>→</span>
+</button>
+
+
+                </form>
+
+                
+                    <p>Your analysis results will appear here.</p>
+                
+                  <div id="message-results" class="results-panel" aria-live="polite">
+</div>
+
+            <!-- RISK LEVEL GUIDE -->
+    <div class="risk-legend">
+    <h3>Understanding Risk Levels</h3>
+
+    <div class="risk-legend-item">
+        <span class="risk-dot low-dot"></span>
+        <div>
+            <strong>Low Risk (0–1)</strong>
+            <p>Few or no warning indicators detected.</p>
+        </div>
+    </div>
+
+    <div class="risk-legend-item">
+        <span class="risk-dot moderate-dot"></span>
+        <div>
+            <strong>Moderate Risk (2–4)</strong>
+            <p>Several warning indicators deserve attention.</p>
+        </div>
+    </div>
+
+    <div class="risk-legend-item">
+        <span class="risk-dot high-dot"></span>
+        <div>
+            <strong>High Risk (5+)</strong>
+            <p>Multiple warning indicators were detected.</p>
+        </div>
+    </div>
+                    
+            </article>
+
+        </section>
+
+        <!-- INFORMATION SECTION -->
+        <section class="information-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">UNDERSTANDING THE RESULTS</p>
+                <h2>Think Before You Trust.</h2>
+            </div>
+
+            <div class="information-grid">
+
+                <article class="information-card">
+                    <span>01</span>
+                    <h3>Inspect</h3>
+                    <p>
+                        Examine URLs and messages for suspicious
+                        characteristics.
+                    </p>
+                </article>
+
+                <article class="information-card">
+                    <span>02</span>
+                    <h3>Understand</h3>
+                    <p>
+                        Learn why certain patterns may deserve
+                        additional attention.
+                    </p>
+                </article>
+
+                <article class="information-card">
+                    <span>03</span>
+                    <h3>Stay Informed</h3>
+                    <p>
+                        Use security awareness and independent
+                        verification before taking action.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- DISCLAIMER -->
+        <footer class="dashboard-footer">
+            <p>
+                PhishCaught is an educational security awareness tool.
+                Results are heuristic indicators, not definitive
+                proof that a URL or message is malicious or safe.
+            </p>
+
+            <span>PHISHCAUGHT © 2026</span>
+        </footer>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
